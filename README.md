@@ -6,9 +6,7 @@
 
 [**→ try it**](https://ciiphersiren.github.io/what-are-you-made-of/)
 
-<!-- demo gif goes here:
-<img src="docs/demo.gif" alt="someone types 'guilt', a box finds their face, 'are you human? yes no' appears, 'no' is deleted, and their body dissolves into the word 'guilt'" width="640">
--->
+<img src="demo.gif" alt="someone types 'sugar', a box finds their face, 'are you human? yes no' appears, 'no' is deleted, and their body dissolves into the word 'sugar'" width="640">
 
 *runs entirely in your browser. no video ever leaves your device.*
 
